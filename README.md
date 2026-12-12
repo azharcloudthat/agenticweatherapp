@@ -1,4 +1,4 @@
-# Weather KPIT App
+# Weather App
 
 A Flask-based weather dashboard that fetches current weather data by city using the Open-Meteo APIs.
 
@@ -48,3 +48,4 @@ curl "http://127.0.0.1:5000/api/weather?city=London&unit=celsius"
 - Uses Open-Meteo Geocoding API and Forecast API.
 - Weather responses are cached briefly in memory to reduce repeated upstream calls.
 - Repository code ownership is defined in `.github/CODEOWNERS`.
+"# agenticweatherapp" 
