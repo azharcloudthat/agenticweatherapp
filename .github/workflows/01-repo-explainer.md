@@ -5,7 +5,8 @@ permissions:
   contents: read 
   copilot-requests: write
 engine: copilot
-#  model: gpt-5
+#If a workflow has no safe-outputs, gh-aw turns on create-issue byitself. That is max: 1, with the title prefix and label set to the workflow ID.
+
 ---
 
 # Repo explainer
