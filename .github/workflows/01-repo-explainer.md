@@ -6,8 +6,6 @@ permissions:
   copilot-requests: write
 engine: copilot
 #  model: gpt-5
-safe-outputs:
-  create-issue: false
 ---
 
 # Repo explainer
