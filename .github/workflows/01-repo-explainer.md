@@ -4,9 +4,10 @@ on: workflow_dispatch # manual trigger
 permissions:
   contents: read 
   copilot-requests: write
-engine:
-  id: copilot
+engine: copilot
 #  model: gpt-5
+safe-outputs:
+  create-issue: false
 ---
 
 # Repo explainer
